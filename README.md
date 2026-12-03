@@ -45,6 +45,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Write the Symmetric Contrastive Loss |  | https://www.tensortonic.com/projects/tiny-clip/clip-contrastive-loss |
 | Add Hard Negatives to the Contrastive Loss |  | https://www.tensortonic.com/projects/tiny-clip/clip-hard-negative-loss |
 | Measure Retrieval with Recall at K |  | https://www.tensortonic.com/projects/tiny-clip/clip-recall-at-k |
+| Write the Pairwise Sigmoid Loss |  | https://www.tensortonic.com/projects/tiny-clip/clip-sigmoid-loss |
 | Build the Scaled Similarity Matrix |  | https://www.tensortonic.com/projects/tiny-clip/clip-similarity-matrix |
 | Classify with Prompts, Zero-Shot |  | https://www.tensortonic.com/projects/tiny-clip/clip-zero-shot-classifier |
 
