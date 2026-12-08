@@ -1,8 +1,17 @@
 import numpy as np
 
-def sigmoid(x):
-    x = np.array(x)
-    return 1/(1 + np.exp(-x))
+def sigmoid(x: list | float) -> np.ndarray | float:
+    """
+    Returns the sigmoid value for a scalar or each element of a list.
+    """
+    x = np.asarray(x, dtype=float)
 
+    sigmoid = 1/(1 + np.exp(-x))
 
-    
+    if x.ndim == 0:
+        return sigmoid.item()
+
+    else:
+        return sigmoid
+
+   
