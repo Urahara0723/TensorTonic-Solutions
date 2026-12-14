@@ -1,36 +1,31 @@
 import numpy as np
 
-def knn_distance(X_train, X_test, k):
-    X_train = np.array(X_train)
-    X_test = np.array(X_test)
-    
-    # Ensure (n, d)
+def knn_distance(X_train: list, X_test: list, k: int) -> np.ndarray:
+    X_train = np.asarray(X_train, dtype=float)
+    X_test = np.asarray(X_test, dtype=float)
+
+    # Handle 1D inputs
     if X_train.ndim == 1:
         X_train = X_train.reshape(-1, 1)
+
     if X_test.ndim == 1:
         X_test = X_test.reshape(-1, 1)
-    
-    # Feature check
-    if X_train.shape[1] != X_test.shape[1]:
-        raise ValueError("Train and test must have same number of features")
-    
-    n_train = X_train.shape[0]
-    
-    # Compute distances
-    diff = X_test[:, None, :] - X_train[None, :, :]
-    dist_sq = np.sum(diff ** 2, axis=2)
-    
-    # Get sorted indices
-    sorted_idx = np.argsort(dist_sq, axis=1)
-    
-    # Take available neighbors
-    k_actual = min(k, n_train)
-    indices = sorted_idx[:, :k_actual]
-    
-    # Pad with -1 if needed
-    if k > n_train:
-        pad_width = k - n_train
-        pad = -1 * np.ones((indices.shape[0], pad_width), dtype=int)
-        indices = np.hstack((indices, pad))
-    
+
+    # Calculate pairwise Euclidean distances
+    diff = X_test[:, np.newaxis, :] - X_train[np.newaxis, :, :]
+    dist = np.sqrt(np.sum(diff**2, axis=-1))
+
+    # Get indices of k nearest neighbours
+    indices = np.argsort(dist, axis=-1, kind="stable")[:, :k]
+
+    # Pad with -1 if k exceeds available training samples
+    if k > X_train.shape[0]:
+        missing = k - X_train.shape[0]
+        indices = np.pad(
+            indices,
+            ((0, 0), (0, missing)),
+            mode="constant",
+            constant_values=-1
+        )
+
     return indices
