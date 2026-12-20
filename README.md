@@ -108,6 +108,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Build the Scaled Similarity Matrix |  | https://www.tensortonic.com/projects/tiny-clip/clip-similarity-matrix |
 | Classify with Prompts, Zero-Shot |  | https://www.tensortonic.com/projects/tiny-clip/clip-zero-shot-classifier |
 | RNN Cell | Implement an Elman RNN cell that combines the current input and previous hidden state before applying tanh. | https://www.tensortonic.com/research/rnn/rnn-cell |
+| Hidden State | Initialize a vanilla RNN hidden state as a floating-point zero matrix for the requested batch and hidden dimensions. | https://www.tensortonic.com/research/rnn/rnn-hidden-state |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mohit07)
 <!-- tensortonic:end -->
