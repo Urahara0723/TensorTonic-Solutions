@@ -130,6 +130,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Complete Vanilla RNN](https://www.tensortonic.com/research/rnn/rnn-full-network?utm_source=github&utm_medium=community&utm_campaign=solutions) | Assemble a vanilla RNN that processes sequences into recurrent hidden states and per-time-step output logits. |
 | [Hidden State](https://www.tensortonic.com/research/rnn/rnn-hidden-state?utm_source=github&utm_medium=community&utm_campaign=solutions) | Initialize a vanilla RNN hidden state as a floating-point zero matrix for the requested batch and hidden dimensions. |
 | [Vanishing Gradients](https://www.tensortonic.com/research/rnn/rnn-vanishing-gradients?utm_source=github&utm_medium=community&utm_campaign=solutions) | Simulate vanishing or exploding RNN gradients by repeatedly applying the hidden matrix's spectral norm. |
+| [Frequent-Word Subsampling](https://www.tensortonic.com/research/word2vec/word2vec-subsampling?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement Word2Vec frequent-word subsampling by computing token retention probabilities from corpus frequencies. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mohit07?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
